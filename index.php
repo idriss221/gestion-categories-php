@@ -42,3 +42,7 @@ function afficheCategorieSansProduit(array $categories): void{
     }
  }
  afficheCategorieSansProduit($categories);
+
+  function saisieChaine(string $message): string {
+     return readline($message);  
+ }
