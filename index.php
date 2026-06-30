@@ -54,3 +54,12 @@ function afficheCategorieSansProduit(array $categories): void{
     }
         return true;
  }
+
+ function rechercheCategorieParCle(array $categories, string $key, string $value): int|bool {
+    foreach ($categories as $index  => $categorie ) {
+        if (($categorie[$key]) === $value) {
+            return $index ;
+        }
+    } 
+    return false;
+ }
