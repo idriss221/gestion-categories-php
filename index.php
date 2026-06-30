@@ -25,3 +25,15 @@ $categories = [
             "produits" => []
          ]
 ];
+
+  foreach ($categories as  $categorie ) {
+     if (count($categorie["produits"]) == 0) {
+          echo $categorie["nom"]."\n";
+     }
+  }
+
+  foreach ($categories as  $categorie ) {
+    if (empty($categorie["produits"])) {
+         echo $categorie["nom"]."\n";
+    }
+ }
