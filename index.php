@@ -46,3 +46,11 @@ function afficheCategorieSansProduit(array $categories): void{
   function saisieChaine(string $message): string {
      return readline($message);  
  }
+
+  function champObligatoire(string $value,string $message): bool{
+    if (empty($value)) {
+        echo $message."\n";
+        return  false;
+    }
+        return true;
+ }
